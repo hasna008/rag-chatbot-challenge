@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+*.pyc
+
+# Node.js
+node_modules/
+.next/
+out/
+build/
+dist/
+.cache/
+
+# Docker
+*.log
+
+# Environnement (clés API, configs sensibles)
+.env
+.env.local
+.env.*.local
+
+# ChromaDB - Base de données vectorielle (peut être lourde)
+backend/chroma_db/
+chroma_db/
+
+# Fichiers OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.project
+.settings/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# PDF documents (optionnel - décommentez si vous voulez ignorer le PDF)
+# data/*.pdf
